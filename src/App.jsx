@@ -51,7 +51,7 @@ function App() {
 
     setIsLoading(true);
     try {
-      const response = await fetch("/tts", {
+      const response = await fetch("https://api.helloworlds.net/tts", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
