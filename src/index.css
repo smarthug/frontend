@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Literata:wght@400;600&display=swap");
+
+:root {
+  font-family: "Space Grotesk", "Trebuchet MS", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1f2a28;
+  background-color: #f4f1ea;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --muted: #5c6a64;
+  --text: #1f2a28;
+  --panel: rgba(255, 255, 255, 0.85);
+  --shadow: 0 18px 40px rgba(28, 45, 36, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(169, 208, 183, 0.25), transparent 50%),
+    radial-gradient(circle at 80% 0%, rgba(248, 205, 164, 0.28), transparent 55%),
+    linear-gradient(120deg, rgba(250, 248, 244, 0.95), rgba(239, 244, 238, 0.95));
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Literata", "Georgia", serif;
+  margin: 0;
+  color: #1c2624;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
